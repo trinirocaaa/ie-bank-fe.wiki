@@ -38,6 +38,10 @@ Backend: A Flask-based API handles account data, integration with the PostgreSQL
 The database serves as the model, storing both the system's data and its structure. It is updated by the backend to ensure the proper execution of operations on the data.
 
 
+#ARCHITECTURE 
+
+![IMAGE](https://github.com/user-attachments/assets/e552be0b-06a1-46ac-bbb9-ed6dcf2d6095)
+
 
 
 ##System Environments and Modes  
